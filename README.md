@@ -52,6 +52,8 @@ Used the SevSeg library to simplify multiplexed 7-segment display handling.
 
 Used non-blocking millis()-based timing instead of delay() to allow responsive button handling and stable display refreshing.
 
+Link to Code: [Code](4digit7segment%20stopwatch%20(Wokwi)/sketch.ino)
+
 ## PCB Layout
 <img width="48%" height="942" alt="Screenshot 2026-05-12 222128" src="https://github.com/user-attachments/assets/fa596b7a-efaa-484b-8020-177efd041e7a" />
 <img width="48%" height="1227" alt="Screenshot 2026-05-12 153432" src="https://github.com/user-attachments/assets/72069eaa-6862-47c4-ada7-6e0636a480e7" />
