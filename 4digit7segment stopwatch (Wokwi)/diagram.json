@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "author": "Anonymous maker",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0.6, "left": -10.2, "attrs": {} },
+    {
+      "type": "wokwi-7segment",
+      "id": "sevseg1",
+      "top": 130.62,
+      "left": 308.32,
+      "attrs": { "digits": "4" }
+    },
+    {
+      "type": "wokwi-pushbutton-6mm",
+      "id": "btn1",
+      "top": 328.2,
+      "left": 169.6,
+      "rotate": 270,
+      "attrs": { "color": "green", "xray": "1" }
+    },
+    {
+      "type": "wokwi-pushbutton-6mm",
+      "id": "btn2",
+      "top": 328.2,
+      "left": 198.4,
+      "rotate": 270,
+      "attrs": { "color": "green", "xray": "1" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 119.45,
+      "left": 296.2,
+      "rotate": 180,
+      "attrs": { "value": "470" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": 100.25,
+      "left": 286.6,
+      "rotate": 180,
+      "attrs": { "value": "470" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r3",
+      "top": 71.45,
+      "left": 296.2,
+      "rotate": 180,
+      "attrs": { "value": "470" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r4",
+      "top": 234.35,
+      "left": 441.6,
+      "attrs": { "value": "470" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r5",
+      "top": 253.55,
+      "left": 441.6,
+      "attrs": { "value": "470" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r6",
+      "top": 320.75,
+      "left": 441.6,
+      "attrs": { "value": "470" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r7",
+      "top": 282.35,
+      "left": 441.6,
+      "attrs": { "value": "470" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r8",
+      "top": 301.55,
+      "left": 441.6,
+      "attrs": { "value": "470" }
+    }
+  ],
+  "connections": [
+    [ "btn1:2.l", "uno:GND.1", "green", [ "v9.6", "h-114.8", "v-288" ] ],
+    [ "btn2:2.l", "uno:GND.1", "green", [ "v19.2", "h-143.6", "v-297.6" ] ],
+    [ "btn1:1.r", "uno:A0", "green", [ "v-39.2", "h5.8" ] ],
+    [ "btn2:1.r", "uno:A1", "green", [ "v-39.2", "h-13.5" ] ],
+    [ "sevseg1:DIG1", "uno:13", "green", [ "h-297.99" ] ],
+    [ "sevseg1:A", "r1:1", "green", [ "v0" ] ],
+    [ "r1:2", "uno:12", "green", [ "h-172.1" ] ],
+    [ "sevseg1:F", "r2:1", "green", [ "v0" ] ],
+    [ "r2:2", "uno:11", "green", [ "h-153" ] ],
+    [ "sevseg1:DIG2", "uno:10", "green", [ "v-38.4", "h-259.9" ] ],
+    [ "sevseg1:DIG3", "uno:9", "green", [ "v-48", "h-260" ] ],
+    [ "sevseg1:B", "r3:1", "green", [ "v0" ] ],
+    [ "r3:2", "uno:8", "green", [ "h-133.6" ] ],
+    [ "sevseg1:G", "r4:1", "green", [ "v0" ] ],
+    [ "sevseg1:C", "r5:1", "green", [ "v0" ] ],
+    [ "sevseg1:D", "r8:1", "green", [ "v0" ] ],
+    [ "sevseg1:E", "r6:1", "green", [ "v0" ] ],
+    [ "r7:1", "sevseg1:DP", "green", [ "h-48", "v-85.56" ] ],
+    [ "sevseg1:DIG4", "uno:2", "green", [ "h86.4", "v-192.84" ] ],
+    [ "r4:2", "uno:3", "green", [ "h18", "v-240", "h-301.6" ] ],
+    [ "r5:2", "uno:4", "green", [ "h46.8", "v-268.8", "h-339.9" ] ],
+    [ "r7:2", "uno:5", "green", [ "h56.4", "v-307.2", "h-359" ] ],
+    [ "r8:2", "uno:6", "green", [ "v0", "h75.6", "v-336", "h-384" ] ],
+    [ "r6:2", "uno:7", "green", [ "v0", "h85.2", "v-364.8", "h-403.2" ] ]
+  ],
+  "dependencies": {}
+}
